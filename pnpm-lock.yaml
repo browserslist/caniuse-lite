@@ -24,8 +24,8 @@ importers:
         specifier: ^1.16.0
         version: 1.16.0
       caniuse-db:
-        specifier: 1.0.30001830
-        version: 1.0.30001830
+        specifier: 1.0.30001832
+        version: 1.0.30001832
       eslint-plugin-prefer-let:
         specifier: ^4.2.2
         version: 4.2.2
@@ -377,8 +377,8 @@ packages:
     resolution: {integrity: sha512-quJQXlTSUGL2LH9SUXo8VwsY4soanhgo6LNSm84E1LBcE8s3O0wpdiRzyR9z/ZZJMlMWv37qOOb9pdJlMUEKFQ==}
     engines: {node: '>=8'}
 
-  caniuse-db@1.0.30001830:
-    resolution: {integrity: sha512-Qx0zLnd9lM/7ETNsfZB+Dk5TVr3kKkEXi3Ivuluf6KECMj3toujllxE6LBoSaoOWvQu30crjDI4/H4IMU/tFKQ==}
+  caniuse-db@1.0.30001832:
+    resolution: {integrity: sha512-EbFiL6WrWLAh5B6fYk3CIIjXcZygyfpNdXuwD7/zlVX6JaL1oVXQSJKekNlLzJg/v/BzJ37KDqLm7x09euTbKw==}
 
   dequal@2.0.3:
     resolution: {integrity: sha512-0je+qPKHEMohvfRTCEo3CrPG6cAzAYgmzKyxRiYSSDkS6eGJdyVJm7WaYA5ECaAD9wLB2T4EEeymA5aFVcYXCA==}
@@ -660,7 +660,7 @@ snapshots:
 
   ansi-regex@5.0.1: {}
 
-  caniuse-db@1.0.30001830: {}
+  caniuse-db@1.0.30001832: {}
 
   dequal@2.0.3: {}
 
